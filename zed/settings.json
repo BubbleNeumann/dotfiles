@@ -7,13 +7,6 @@
 // custom settings, run the `open default settings` command
 // from the command palette or from `Zed` application menu.
 {
-  "assistant": {
-    "default_model": {
-      "provider": "zed.dev",
-      "model": "claude-3-5-sonnet-20240620"
-    },
-    "version": "2"
-  },
   "telemetry": {
     "metrics": false
   },
@@ -32,6 +25,12 @@
   "inlay_hints": {
     "enabled": true
   },
+  "title_bar": {
+		"show_sign_in": false,
+		"show_onboarding_banner": false,
+		"show_user_picture": false,
+	},
+  "file_scan_exclusions": ["**/*.pyc", "__pycache__"],
   "languages": {
     "Python": {
       "format_on_save": { "language_server": { "name": "ruff" } },
