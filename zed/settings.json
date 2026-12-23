@@ -56,5 +56,15 @@
       "language_servers": ["ty", "ruff"],
       "tab_size": 4,
     }
-  }
+  },
+  // command + shift + x. reopen zed to automatically install
+  "auto_install_extensions": {
+    "material-icon-theme": true,
+    "toml": true,
+    // "dockerfile": true,
+    // "docker-compose": true,
+    "ruff": true,
+    "ty": true
+  },
+  "icon_theme": "Material Icon Theme",
 }
