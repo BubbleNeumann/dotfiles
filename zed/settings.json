@@ -8,6 +8,7 @@
 // from the command palette or from `Zed` application menu.
 {
   "telemetry": {
+    "diagnostics": false,
     "metrics": false
   },
   "vim_mode": true,
@@ -18,10 +19,15 @@
     "light": "One Light",
     "dark": "Gruber Blueberry 🫐"
   },
+  "project_panel": {
+    "dock": "left",
+  },
   "autosave": "on_focus_change",
   "show_whitespaces": "all",
-  "relative_line_numbers": true,
-  "copy_on_select": true,
+  "relative_line_numbers": "enabled",
+  "cursor_animation": {
+    "enabled": true,
+  },
   "inlay_hints": {
     "enabled": true
   },
@@ -30,12 +36,25 @@
 		"show_onboarding_banner": false,
 		"show_user_picture": false,
 	},
-  "file_scan_exclusions": ["**/*.pyc", "__pycache__"],
+ "git": {
+    "date_format":"%Y-%m-%d",
+    "blame": {
+      // Show "relative" or "absolute" dates in the blame gutter.
+      "date_style": "absolute",
+      "show_avatar": false,
+    },
+  },
+  "file_scan_exclusions": [
+    "**/.git",
+    "**/.idea",
+    "**/*.pyc",
+    "__pycache__"
+  ],
   "languages": {
     "Python": {
-      "format_on_save": { "language_server": { "name": "ruff" } },
       "formatter": { "language_server": { "name": "ruff" } },
-      "language_servers": ["pyright", "ruff"]
+      "language_servers": ["ty", "ruff"],
+      "tab_size": 4,
     }
   }
-
+}
