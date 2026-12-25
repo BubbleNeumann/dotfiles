@@ -1,3 +1,6 @@
+
+gruvbuddy.json is for zed
+
 ```
 sudo apt update -y && sudo apt upgrade
 
